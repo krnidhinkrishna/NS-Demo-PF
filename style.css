@@ -58,9 +58,19 @@ button{
     margin-top: 10px;
     padding: 12px 25px;
     font-size: 1rem;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    background: linear-gradient(90deg, #ff9800, #ff5722)
     border: none;
-    border-radius: 8px;
+    border-radius: 50px;
     cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(255, 152, 0, 0.6);
+}
+
+.hero-content button:hover{
+   transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 0 20px #ff9800, 0 0 40px #ff9800, 0 0 60px #ff9800;
 }
 
 .background-video {
