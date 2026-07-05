@@ -48,3 +48,10 @@ const observer = new IntersectionObserver((entries) => {
 hiddenSections.forEach(section => {
     observer.observe(section);
 });
+
+const heroVideo = document.querySelector(".background-video");
+
+window.addEventListener("scroll", () => {
+    const scrollValue = window.scrollY;
+    heroVideo.style.transform = `translateY(${scrollValue * 0.3}px)`;
+});
