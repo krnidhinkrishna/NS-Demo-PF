@@ -7,18 +7,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <nav>
         <div class="logo">Naruto & Sasuke</div>
         <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#naruto">Naruto</a></li>
-            <li><a href="#sasuke">Sasuke</a></li>
-            <li><a href="#brotherhood">Brotherhood</a></li>
-            <li><a href="#battles">Battles</a></li>
-            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#home" id="home-link" class="active">Home</a></li>
+            <li><a href="#naruto" id="naruto-link">Naruto</a></li>
+            <li><a href="#sasuke" id="sasuke-link">Sasuke</a></li>
+            <li><a href="#brotherhood" id="brotherhood-link">Brotherhood</a></li>
+            <li><a href="#battles" id="battles-link">Battles</a></li>
+            <li><a href="#gallery" id="gallery-link">Gallery</a></li>
         </ul>
     </nav>
-    <section class="hero">
+
+    <section class="hero" id="home">
         <video autoplay muted loop playsinline class="background-video">
             <source src="assets/intro.mp4" type="video/mp4">
         </video>
@@ -31,7 +33,55 @@
         </h1>
         <h2>Shinobi Portfolio</h2>
         <p>Dream. Believe. Fight. Achieve.</p>
-        <button>Enter the Shinobi World</button>
+        <a href="#naruto" class="hero-btn">Begin the Journey</a>
+        </div>
+    </section>
+
+    <section id="naruto" class="naruto-section hidden">
+        <div class="naruto-container">
+            <div class="naruto-image">
+                <img src="assets/Naruto.jpg" alt="Naruto Uzumaki">
+            </div>
+            <div class="naruto-content">
+                <h2>Naruto Uzumaki</h2>
+                <h3>The Seventh Hokage</h3>
+                <p>Naruto Uzumaki never gave up on his dream of becoming Hokage. Through courage, friendship, and determination, he inspired an entire generation of shinobi</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sasuke" class="sasuke-section hidden">
+        <div class="sasuke-container">
+            <div class="sasuke-content">
+                <h2>Sasuke Uchiha</h2>
+                <h3>The Last Uchiha</h3>
+                <p>Sasuke Uchiha walked a difficult path filled with revenge, sacrifice, and redemption. His journey ultimately led him back to protecting the Hidden Leaf Village alongside Naruto</p>
+            </div>
+             <div class="sasuke-image">
+                <img src="assets/Sasuke.jpg" alt="Sasuke Uchiha">
+            </div>
+        </div>
+    </section>
+
+    <section id="brotherhood" class="brotherhood-section hidden">
+        <h2>Brotherhood</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Academic Days</h3>
+                <p>Two rivals met for the first time in the Hidden Leaf Village.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Valley of the End</h3>
+                <p>Their friendship turned into one of the greatest rivalries in anime history.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Fourth Great Ninja War</h3>
+                <p>They fought together to protect the shinobi world.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Final Battle</h3>
+                <p>After one last fight, they finally understood each other.</p>
+            </div>
         </div>
     </section>
 </body>

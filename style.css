@@ -1,9 +1,14 @@
+html{
+    scroll-behavior: smooth;
+}
+
 /*Reset default browser styles*/
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 
 /*Naruto Font*/
 @font-face {
@@ -54,7 +59,9 @@ button{
     font-size: 1.2rem;
 }
 
-.hero-content button{
+.hero-btn{
+    display: inline-block;
+    text-decoration: none;
     margin-top: 10px;
     padding: 12px 25px;
     font-size: 1rem;
@@ -66,9 +73,10 @@ button{
     cursor: pointer;
     transition: all 0.4s ease;
     box-shadow: 0 0 15px rgba(255, 152, 0, 0.6);
+
 }
 
-.hero-content button:hover{
+.hero-btn:hover{
    transform: translateY(-5px) scale(1.05);
     box-shadow: 0 0 20px #ff9800, 0 0 40px #ff9800, 0 0 60px #ff9800;
 }
@@ -161,4 +169,155 @@ nav ul li a {
 
 nav ul li a:hover {
     color: #ff9800;
+}
+
+nav ul li a.active {
+    color: #ff9800;
+}
+
+/*Naruto Section*/
+.naruto-section {
+    min-height: 100vh;
+    background: #0b0b0b;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+}
+
+.naruto-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.naruto-image img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+.naruto-content {
+    max-width: 600px;
+}
+
+.naruto-content h2 {
+    font-size: 3rem;
+    color: #ff9800;
+}
+
+.naruto-content h3 {
+    margin-top: 15px;
+    font-size: 2rem;
+}
+
+.naruto-content p {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/*Sasuke Section*/
+.sasuke-section{
+    min-height:100vh;
+    background:#090909;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px;
+}
+
+.sasuke-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.sasuke-image img{
+    width:350px;
+    border-radius: 10px;
+}
+
+.sasuke-content{
+    max-width:600px;
+}
+
+.sasuke-content h2{
+    color:#7b2cff;
+    font-size:3rem;
+}
+
+.sasuke-content h3{
+    margin-top:15px;
+    font-size:2rem;
+}
+
+.sasuke-content p{
+    margin-top:20px;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+/*Brotherhood Section*/
+.brotherhood-section {
+    min-height: 100vh;
+    background: #050505;
+    color: white;
+    padding: 80px 50px;
+}
+
+.brotherhood-section h2{
+    text-align: center;
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 60px;
+} 
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+    border-left: 4px solid #ff9800;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.timeline-item::before{
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 8px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ff9800;
+    box-shadow: 0 0 20px #ff9800;
+}
+
+.timeline-item h3{
+    color: #ff9800;
+    margin-bottom: 10px;
+}
+
+.timeline-item p{
+    line-height: 1.8;
+}
+
+/*Hidden State*/
+.hidden {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: all 1s ease;
+}
+
+/*Visible State*/
+.show {
+    opacity: 1;
+    transform: translateY(0);
 }
