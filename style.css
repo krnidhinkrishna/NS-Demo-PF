@@ -27,11 +27,15 @@ button{
     height: 100vh;
     display: flex;
     justify-content: center;
-    align-items: last baseline;
+    align-items: center;
     text-align: center;
 }
 
 /*Hero Content*/
+.hero-content{
+    transform: translateY(250px);
+}
+
 .hero-content h1{
     font-size: 4rem;
 }
@@ -47,7 +51,7 @@ button{
 }
 
 .hero-content button{
-    margin-top: 30px;
+    margin-top: 10px;
     padding: 12px 25px;
     font-size: 1rem;
     border: none;
@@ -76,11 +80,25 @@ button{
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.25);
+    background: rgba(0, 0, 0, 0.35);
     z-index: -1;
 }
 
 .hero-content{
     position: relative;
     z-index: 1;
+}
+
+.naruto {
+    color: #ff9800;
+    text-shadow: 0 0 10px #ff9800;
+}
+
+.sasuke {
+    color: #7b2cff;
+    text-shadow: 0 0 10px #7b2cff;
+}
+
+.and {
+    color: white;
 }
