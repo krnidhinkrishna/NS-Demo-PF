@@ -60,7 +60,7 @@ button{
     font-size: 1rem;
     font-weight: bold;
     color: rgb(0, 0, 0);
-    background: linear-gradient(90deg, #ff9800, #ff5722)
+    background: linear-gradient(90deg, #ff9800, #ff5722);
     border: none;
     border-radius: 50px;
     cursor: pointer;
@@ -121,4 +121,44 @@ button{
         opacity: 1;
         transform: translateY(250px);
     }
+}
+
+/*Navigation*/
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+}
+
+nav .logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ff9800;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ff9800;
 }
